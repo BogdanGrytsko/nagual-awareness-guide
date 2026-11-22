@@ -327,3 +327,108 @@ they can and fail.
 - **Counterargument to address:** "It's practice, not science; judge it by its fruits" (William James,
   pragmatism). That position is fair, but taking it means giving up the "law" language ("that's the way
   it operates").
+
+---
+
+## Addendum: biography deep-dive (2026-11-22)
+
+Tags: [V] = read on the page; [U] = search snippet or weak aggregator only. Where the source is
+Beckwith's own account, [V] confirms that he *says* it, not that it happened.
+
+### Education
+- **Morehouse College** (freshman; went to hear Howard Thurman), then **transferred to USC** "in the
+  early '70s", **psychobiology** major on a pre-med track (Edge 2010 [V]; Next Level Soul 2023 [V];
+  *Spiritual Liberation* excerpt on Beyond Words [V]).
+- **No graduation or bachelor's degree found** anywhere.
+- **"Dr."**: a "Doctorate in Religious Science from the United Church of Religious Science in 2003"
+  (universespirit.org, promotional bio [V]). That is his own denomination, not an accredited
+  university. An aggregator claims a 1985 doctorate of divinity instead [U]. No accredited or honorary
+  university doctorate was found.
+- **Ministry school:** Ernest Holmes College; "took me five years to graduate from a three year program".
+
+### Arrest: his three accounts (no court or news record found)
+- **Book** (*Spiritual Liberation*):
+  - Started as a "modest cottage industry", ending "with distribution in D.C., Atlanta, Nashville,
+    New York, and Los Angeles".
+  - For a final sale he stored marijuana at home for the first time and was "busted, compliments of
+    an informant". "The size of my operation made the charges serious."
+  - The case was dismissed after his lawyer raised a "technicality" in chambers. The judge: "That
+    was a lucky break, young man." [V]
+- **Podcast** (Light Watkins ep. 215):
+  - The drugs were delivered to a stash house. Police picked him up on the street, took him to the
+    house and asked if it was his ("I don't live here"). They cuffed him, got a warrant *afterwards*,
+    and staged the arrest.
+  - At trial a motorcycle officer who "wasn't even on the scene" testified about the informant.
+  - The defence objected that this was hearsay and demanded the informant appear. After three days
+    the prosecutor said "the informant is afraid for his life". The judge: "I have no other recourse
+    but to set you free." "No record, nothing." [V]
+- **Edge 2010:** "released on technicality". [V]
+- **Dates don't add up:** "early 1970s at USC" doesn't fit a July 1956 birth (age 14–17) plus a
+  Morehouse start. A mid-to-late-1970s arrest at about 19–23 fits better (inference).
+- **Order of events:** the book places the awakening dream *before* the arrest; he did the last deal
+  anyway.
+
+### Lineage
+- **First teacher:** Dr. Daniel L. Morgan, Guidance Church of Religious Science. His line "heaven and
+  hell are states of consciousness" led Beckwith to practitioner licensing [V].
+- **Before Agape** he was a full-time paid practitioner ("six to eight people every single day, six
+  days a week") and taught for 3–5 years [V].
+- **Ordained in 1985** [U]. May have been Director of Training at the UCRS World Ministry of Prayer [U].
+- **The chain:** Holmes → Religious Science institutions → Morgan → Beckwith. It's a school and
+  licensing track, not a personal apprenticeship.
+- **Named influences:** Thurman, Krishnamurti, Yogananda, Osho, Thich Nhat Hanh, Inayat Khan,
+  Swedenborg, Teilhard, Walter Russell, Joel Goldsmith, Emma Curtis Hopkins, G.W. Carver,
+  Thomas R. Kelly [V].
+
+### How Agape started
+- **Founded** 1985/86 (Nov 30, 1986 per Light Watkins [V]), with about 20 people in his Santa Monica
+  living room [U].
+- **Venues:** the basement of the Fairmont hotel → Olympic Blvd → Culver City, a converted industrial
+  office at 5700 Buckingham Pkwy (about 1999; apparently **rented**) → the Saban Theatre (2018,
+  rented). From a congregant's 2019 column [V], plus Beliefnet and Grokipedia [U].
+- **No building purchase found** (contrast Rev. Ike's $500k Palace). No data on early donors, loans
+  or who paid the first rent.
+- **Inferred funding:** his practitioner fees, then offerings. In 2000 the Jewish Journal called it
+  "a new offshoot of the Church of Religious Science" with about 3,000 Jewish Angelenos [V].
+- **Split from UCRS:** a split is claimed [U], but no date or reason was found. The 2003 UCRS
+  doctorate suggests ties continued after Agape was founded.
+- **Revelation conference** has run annually since about 1994 [U]. **Agape University**: a 30-week
+  Foundations course, then a 2-year practitioner track, then ministerial studies [V].
+- **Controversies:** none verifiable. The often-cited "Agape sexual misconduct/money" post is about
+  **Agape Christian Fellowship, Arlington TX** (Terry Hornbuckle), which is unrelated [V].
+
+### Teaching, wider than the Oprah episode
+- **Affirmative prayer in six steps:** Gratitude, Recognition, Unification, Realization, Thanksgiving,
+  Release. This is Holmes's five steps with Gratitude added in front [V/U].
+- **Four stages** (*Life Visioning*, 2012): Victim → Manifester → Channel → Being [U, matches Oprah].
+- **"All forgiveness is self-forgiveness."** He says it affects "blood chemistry" [V].
+
+### Health and medicine
+- **No public report of illness, surgery or death** for Beckwith, Rickie Byars or the children.
+- ***HEAL* (2017)**: critics called the film "junk science" and an "infomercial" (LA Times via
+  Wikipedia [V]). His lines, from a viewer's notes [V]: "We give too much authority to someone in a
+  white coat. We throw our power away when we simply let a doctor tell us the treatment is something
+  like a pharmaceutical", and we "become a victim twice… to an authority figure". Agape's store
+  sells the DVD [U].
+
+### Family
+- **Married to Rickie Byars** about 2000 [U].
+- **Divorce:** case BD655574, *Rickie Byars Beckwith vs Michael Bernard Beckwith*, LA Superior Court,
+  filed 2017-03-09 (docket listings, snippet only [U]); reportedly final in 2021 [U, content farms].
+- **Children:** "four adult children and six grandchildren" (pre-divorce bio [V]), which suggests a
+  blended family.
+- **Rickie** ran Agape's music for 30+ years; reportedly left Agape in 2018 [U].
+
+Main sources:
+- [Beyond Words excerpt](https://beyondword.com/blogs/beyond-words-blog/rev-michael-beckwith-my-entry-into-the-spiritual-life)
+- [Light Watkins ep. 215 transcript](https://www.buzzsprout.com/926167/15285262/transcript)
+- [Edge 2010](https://www.edgemagazine.net/2010/04/the-answer-is-you-michael-bernard-beckwith/)
+- [Next Level Soul](https://nextlevelsoul.com/michael-bernard-beckwith/)
+- [universespirit bio](https://www.universespirit.org/michael-beckwith)
+- [SMDP 2019](https://smdp.com/2019/02/06/revved-up/)
+- [Jewish Journal 2000](https://jewishjournal.com/cover_story/3604/)
+- [Agape prayer](https://events.agapelive.com/the-power-of-prayer/)
+- [Agape University](https://agapelive.com/university/agape-university/)
+- [HEAL (Wikipedia)](https://en.wikipedia.org/wiki/Heal_(film))
+- [HEAL notes](https://wellnessworkability.com/2020/05/09/heal-documentary-notes/)
+- [Rickie Byars bio](https://rickiebyars.org/biography/)
