@@ -64,6 +64,12 @@ ALIASES = [
     (r"at Kate" + B, 'ate'),
     (r"having her panic attack", 'having [redacted: medical episode]'),
     (r"(?<=\] )St\.(?= Did you notice)", '[fenn].'),
+    # call 80: "Ste" before "will be late" = fenn; capitalised "Latte" = fenn's partner; a child's friend
+    (B + r"Ste(?= will be late)", '[fenn]'),
+    (B + r"Latte" + B, "[fenn's partner]"),
+    (r"(?<=my best friend )Athens" + B, '[a friend]'),
+    # call 80: fenn's partner's suspected diagnosis; the teacher's commentary stays, the condition does not
+    (B + r"(?:multiple MS|MS|multiple" + NL + r"?sclerosis)" + B, '[condition]'),
     # named in passing, identity not established
     (B + r"(?:Ala|Ela|Ella|Maya|Dwan|Christine|Lona|Lana|Cau|Yara|David|Andy|Justin)" + B, '[name]'),
 ]
@@ -86,6 +92,11 @@ REDACTIONS = {
                  ('block', '00:48:14', '00:48:21', "[redacted: a third party's private details]"),
                  ('block', '01:12:56', '01:48:44', "[redacted: yar's wife - medical episode and private context]"),
                  ('block', '02:21:12', '02:25:24', "[redacted: yar's wife - medical follow-up]")],
+    'call-80-': [('block', '00:06:47', '00:06:52', '[redacted: family medical]'),
+                 ('block', '01:39:57', '01:40:05', "[redacted: fenn's partner - medical]"),
+                 ('block', '01:26:27', '01:27:39', "[redacted: the teacher's sexual encounter with an unnamed woman, given as an example of spirit at work]"),
+                 ('block', '02:46:52', '02:47:17', "[redacted: financial arrangements between the teacher and yar's family]"),
+                 ('block', '02:19:24', '02:19:52', '[redacted: family medical]')],
     'call-74-': [('block', '00:33:42', '00:35:16', "[redacted: fenn's personal finances]"),
                  ('block', '00:36:26', '00:36:50', "[redacted: financial arrangements between the teacher and yar's family]"),
                  ('amounts', '00:30:00', '00:44:00', '[amount]')],
