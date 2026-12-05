@@ -70,6 +70,12 @@ ALIASES = [
     (r"(?<=my best friend )Athens" + B, '[a friend]'),
     # call 80: fenn's partner's suspected diagnosis; the teacher's commentary stays, the condition does not
     (B + r"(?:multiple MS|MS|multiple" + NL + r"?sclerosis)" + B, '[condition]'),
+    # call 81: "Lotte" = fenn's partner; lowercase "steam" and "Steve" here are fenn (capitalised
+    # "Steam" in call 81 is the Valve game store and stays); her symptoms come out, the commentary stays
+    (B + r"Lotte" + B, "[fenn's partner]"),
+    (r"(to see if" + NL + r")steam" + B, r"\1[fenn]"),
+    (r"(?<=an opinion )Steve" + B, '[fenn]'),
+    (r"Slow nervous system" + NL + r"well living system degradation", r"[redacted: medical]\1[redacted: medical]"),
     # named in passing, identity not established
     (B + r"(?:Ala|Ela|Ella|Maya|Dwan|Christine|Lona|Lana|Cau|Yara|David|Andy|Justin)" + B, '[name]'),
 ]
@@ -97,6 +103,8 @@ REDACTIONS = {
                  ('block', '01:26:27', '01:27:39', "[redacted: the teacher's sexual encounter with an unnamed woman, given as an example of spirit at work]"),
                  ('block', '02:46:52', '02:47:17', "[redacted: financial arrangements between the teacher and yar's family]"),
                  ('block', '02:19:24', '02:19:52', '[redacted: family medical]')],
+    'call-81-': [('block', '00:44:03', '00:44:26', "[redacted: fenn's partner - medical]"),
+                 ('block', '01:12:40', '01:14:29', "[redacted: a visiting acquaintance's health]")],
     'call-74-': [('block', '00:33:42', '00:35:16', "[redacted: fenn's personal finances]"),
                  ('block', '00:36:26', '00:36:50', "[redacted: financial arrangements between the teacher and yar's family]"),
                  ('amounts', '00:30:00', '00:44:00', '[amount]')],
