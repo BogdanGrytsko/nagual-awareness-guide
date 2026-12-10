@@ -16,6 +16,9 @@ B = r'\b'
 NL = r'(\n\[[\d:]+\] )'  # a caption line break, so phrases split across lines can be matched
 
 ALIASES = [
+    # call 82 (Whisper): garbles that must be fixed before the generic name rules below run
+    (r"Helen Harty", 'hale and hearty'),
+    (r"David Ike" + B, 'Reverend Ike'),
     # fenn (Steen) and his caption garbles; "Steam" only where it is used as his name
     (B + r"(?:St[e]+n|Sten|Stein|Stin|Stina|Stain|Sting|Stig|Yestine|stin)" + B, '[fenn]'),
     (B + r"Ste(?='s|,|\. Can)", '[fenn]'),
@@ -76,6 +79,23 @@ ALIASES = [
     (r"(to see if" + NL + r")steam" + B, r"\1[fenn]"),
     (r"(?<=an opinion )Steve" + B, '[fenn]'),
     (r"Slow nervous system" + NL + r"well living system degradation", r"[redacted: medical]\1[redacted: medical]"),
+    # call 82 (Whisper transcript): fenn's partner as "Lodis'"/"lot"/"lotte"; "Steam" = fenn;
+    # "Jaar's"/"Jah's old" son = yar's son; "Nawal" = Nagual; her symptoms and risk factors come out
+    (B + r"Lodis'", "[fenn's partner]'s"),
+    (r"(?i)" + B + r"lotte" + B, "[fenn's partner]"),
+    (r"(?<=\] )lot(?= is saying)|(?<=pounds to )lot" + B, "[fenn's partner]"),
+    (B + r"Steam(?=, what's been happening)", '[fenn]'),
+    (r"(?:50 year old )?(?:Jaar's|Jah's old) son", lambda m: m[0].replace("Jaar's son", "[yar's son]").replace("Jah's old son", "[yar's son]")),
+    (B + r"Nawal" + B, 'Nagual'),
+    (r"what she feels in her legs", 'what she feels [redacted: symptom]'),
+    (r"her legs will", 'her [redacted: symptom] will'),
+    (B + r"tingling" + B, '[symptom]'),
+    (r"\[symptom\] in my legs", '[symptom]'),
+    (r"happening in my legs", 'happening [redacted: symptom]'),
+    (r"(out of your" + NL + r")legs\.", r"\1[redacted: symptom]."),
+    (r"It's risk factors\. She's living in countries" + NL + r"devoid of sunlight and smoking\.", r"[redacted: risk factors]\1[redacted]."),
+    (r"She's got a progressive disease\.", "[redacted: fenn's partner - medical]."),
+    (r"six hundred thousand pounds", '[amount]'),
     # named in passing, identity not established
     (B + r"(?:Ala|Ela|Ella|Maya|Dwan|Christine|Lona|Lana|Cau|Yara|David|Andy|Justin)" + B, '[name]'),
 ]
@@ -105,6 +125,8 @@ REDACTIONS = {
                  ('block', '02:19:24', '02:19:52', '[redacted: family medical]')],
     'call-81-': [('block', '00:44:03', '00:44:26', "[redacted: fenn's partner - medical]"),
                  ('block', '01:12:40', '01:14:29', "[redacted: a visiting acquaintance's health]")],
+    'call-82-': [('block', '01:45:33', '01:45:37', "[redacted: fenn's partner - medical]"),
+                 ('amounts', '01:53:50', '01:54:12', '[amount]')],
     'call-74-': [('block', '00:33:42', '00:35:16', "[redacted: fenn's personal finances]"),
                  ('block', '00:36:26', '00:36:50', "[redacted: financial arrangements between the teacher and yar's family]"),
                  ('amounts', '00:30:00', '00:44:00', '[amount]')],

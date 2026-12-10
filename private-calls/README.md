@@ -53,8 +53,9 @@ between the teacher and `yar`'s family (calls 70, 71 and 74); `yar`'s wife's bod
 | 79 | 2026-11-18 | 3/8 | 2:44:09 | fenn's "bouncer" self-description; leading his comedy group; I Ching hexagram 1; "godless children of Saturn"; yar's family leadership (wife's episode redacted); "you're not here to question… a complete tyranny"; Beckwith essays reassigned ×3 |
 | 80 | 2026-11-26 | 4/8 | 2:49:26 | yar's father and church tithing vs Reverend Ike; "how can I make more money" as wasted thinking power; tech CEOs and "demonic" machine thinking; the wife warning and "pay for my apprenticeship"; fenn's partner's health (diagnosis redacted), smoking, Thailand in January, hearing and EFT, anger/scream exercise; "terminal stupidity" |
 | 81 | 2026-12-03 | 5/8 | 2:11:58 | fenn quitting smoking for his partner's health (symptoms redacted) and "you abandoned her"; yar's EFT YouTube channel in Ukrainian, the "Irina" no-show role-play, "zero confidence that you'll stick with it" and the 100-upload rule; the teacher's novel: "In 2027 I'll have a book deal" (sealed as `analysis/prediction-2026-12-05-book-deal.md`) |
+| 82 | 2026-12-10 | 6/8 | 2:23:54 | yar's Joseph reading (Gen 41–47) and "double dreams" for trading; "only a Jew would think of that" (00:05:08); the son-who-learns-it role-play; a 3-day dry fast assigned (00:30:45), water refused, later called off in TAC; "clean vs dirty predation"; fenn's partner's health (details redacted), nicotine gum, the teacher's [amount] counterfactual; I Ching and the present moment |
 
-Dates are YouTube upload dates. \*Call 73 was probably recorded on Thursday 2026-09-03: `[fenn]`
+Dates are YouTube upload dates, except call 82 (recording date; transcribed with Whisper from the local Zoom audio, so no speaker turns). \*Call 73 was probably recorded on Thursday 2026-09-03: `[fenn]`
 says "today is… Thursday".
 
 Video IDs, for re-fetching: 70 `5ViBEze487k`, 71 `vWL0bZZn-mo`, 72 `SG3W1HPDd9k`, 73 `EKOeCVzK6J8`, 74 `ZzsYu1ISEeU`, 75 `He9GWW6VIWk`,
