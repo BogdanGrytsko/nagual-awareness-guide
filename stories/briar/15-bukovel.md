@@ -1,0 +1,10 @@
+# Ep 15 — Bukovel, the three of us (winter 2021–22; chronology approximate)
+
+- briar proposed a drive for the three of them on the Transfăgărășan in Romania. yar's wife agreed and so did yar, but later she dropped that plan. They agreed on Bukovel instead, with separate rooms. briar said hers would be "in another part of the building" from theirs (alluding, you know, to what). yar paid half of her room, and told his wife, of course.
+- Saturday morning: the drive to Bukovel, talking and music. Lunch at a nice restaurant. "Needless to say I pay for everything, and I love it. Money is not a problem."
+- The spa. briar was late but came. The first time they saw her in a swimsuit: "Looks good!" By then his wife had lost weight; both women were relatively slim. "I'm the most sporty one." briar left early; yar and yar's wife stayed another hour or so.
+- Dinner at another fancy restaurant, a 10-minute drive away. All cool. briar had to get back to her room by a set time. yar asked whether it could wait a bit; it could, and they left around 10:10–10:20.
+- She went to her room and they went to theirs: great sex. yar's wife, half joking and half policing, asked whether he'd had enough, or would he slip away in the middle of the night. Ha.
+- Next day: yoga and stretching in the gym (yar's idea), then breakfast. Sunny and warm. yar wanted to climb a small mountain; both were reluctant. He pushed. yar's wife gave in ("fine"), and briar, rather cornered, came too. yar ran up easily ("so much energy"), waiting for them here and there; they climbed, yar's wife leading.
+- At the top: a bar, nice tea, relaxation. briar and yar's wife sat on his left and right; maybe some pictures. While yar's wife was in the toilet, briar told him the trip was going well and all participants were behaving. yar and yar's wife went down on a slide; briar was scared and took the chairlift.
+- The drive back. Lunch stop at a secluded place; it was getting colder, and he gave briar his jacket ("funny and nice to see her in it"). A bit tired. On the last stretch briar livened up and led the conversation, which was good. They dropped her off and went home.
