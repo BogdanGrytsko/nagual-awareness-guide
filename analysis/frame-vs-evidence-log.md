@@ -784,9 +784,36 @@ teacher's.
   legitimate. His doubt was also sound, and the teacher said so. But the concession changed
   nothing about the task. The lesson drawn was how to stop raising the point.
 - **Counter-examples, logged on purpose:** the concession itself is public and plain. In call 41 the
-  teacher also withdrew a criticism after checking with `fenn`: *"Okay, great. So, I misheard that"*
-  (`00:57`). The advice to learn selling is sound on its own.
+  teacher also admitted a mishearing after checking with `fenn` (next entry). The advice to learn
+  selling is sound on its own.
 - **Verdict:** **point conceded, teaching unchanged.**
+
+### Call 41: an answer decided before it was heard
+
+- **Source:** call 41 (2025-04-11), caption tier, `yar` and `fenn` present.
+- **The setup:** `yar` was asked about a *Dragons' Den* inventor with 40 inventions and no income.
+  Just before he answered, the teacher told `fenn`: *"Now watch how he'll give a woke answer right
+  now"* (`00:49`).
+- **What `yar` said:** *"it was still beneficial **for him** if he has listened to dragons even
+  though it was humiliating"* (`00:49`). The feedback was good for the inventor.
+- **What the teacher heard:** *"you think that ah **his invention will be good for mankind**…
+  You should not be going into business. You shouldn't even open a cafe"* (`00:56`).
+- **The timing:** the harshest passage of the call, including the porn remark and *"I truly do pity
+  you"*, begins straight after `yar`'s sentence (`00:49`–`00:51`). The mishearing came to light only
+  at `00:56`–`00:58`.
+- **What happened next:** `yar` corrected him. The teacher first held his ground (*"this is not what
+  I heard last time"*), then asked `fenn`, who confirmed `yar`'s version. *"Okay, great. So, I
+  misheard that."* Nothing said on the strength of it was withdrawn, and the lesson was reapplied:
+  *"he can't continue the way he is… So that is where you're at too."*
+- **Reading:** he predicted the answer, then heard the prediction. For a teaching built on presence
+  and inner silence, that is a miss on its own terms, for this one answer. It says nothing about
+  the whole call.
+- **Judgement, not fact** (Claude's odds): the mishearing helped trigger the attack, 70%. `yar`'s own
+  hypothesis is that the exposed Steam page, 22 minutes earlier, soured the call: 40%. Against it:
+  the gap is long, and the teacher reads the essays, so that morning's essay also explains why porn
+  was the insult.
+- **Fairness:** he checked with a witness and admitted the error in front of both.
+- **Verdict:** **premise withdrawn, conclusion kept.**
 
 ## Open items
 
