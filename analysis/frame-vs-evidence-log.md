@@ -727,6 +727,67 @@ teacher's.
 - **Verdict:** **frame won** in the telling. The evidence was available to the teacher before he
   made the claim.
 
+### Call 41 (2025-04-11): the shared Steam page, and the porn remark
+
+- **Sources:** `yar`'s call 41, caption tier, `yar` and `fenn` present; the recording's video,
+  checked frame by frame 2026-12-21; `yar`'s essay of the same morning (TAC #27876); TAC #27886.
+  The account name and game titles are kept out of this repo.
+- **Context:** the teacher shared his own Steam store page to show `yar` that small developers get
+  no visibility there.
+- **What was on screen:**
+  - `00:25:12`: his library, 12 entries. Eleven are ordinary games or launchers. One is a free
+    adult visual novel, greyed out (not installed).
+  - `00:26:55`: the row "Recommended based on the games you play". **All four titles are
+    explicit sex games.** Four more adult titles scroll past in other sections, plus a sequel to
+    one of them. Steam flags all of these, and the library title, as adult-only sexual content
+    (flags checked 2026-12-21). That category is reportedly hidden unless the account turns it on.
+- **What he said:** *"I've never played these games. What the [bleep] is all this…"*
+  (`00:27:00`), then *"Where are all this coming up? Porn gets everywhere, man"* (`00:27:38`).
+- **What he said to `yar` 23 minutes later:** *"all you do is run to your porn channels… I truly do
+  pity you"* (`00:50`). That morning `yar` had written openly in TAC that he was down from hours a
+  day, five days a week, to about once a week. The reduction was not mentioned. The next day
+  `yar` wrote: *"Right now I don't feel safe to share, due to how my last call with Nagual went"*
+  (#27886).
+- **Judgement, not fact** (Claude's odds, given to `yar` 2026-12-21/22): the adult title was opened
+  at least once, 90%; a regular habit, 20–25%; he remembered it when he spoke, 70%; he was
+  deflecting, whether or not he remembered, 80%.
+- **Fairness:**
+  - *"I've never played these games"* may be literally true of the four on screen.
+  - The library title is free, was not installed, and no playtime is visible. Someone else could
+    have added it.
+  - His visible store tags and "recent playtime" rows name ordinary genres, none sexual.
+  - He does not condemn porn as such (call 56), and he later spoke openly about AI girlfriends.
+  - Playing such a game is his own business and is not the finding.
+- **The finding is the asymmetry.** `yar` disclosed a habit in writing, under his own name, and was
+  shamed with it. The teacher met evidence on his own screen with "what is this?", and nobody
+  on the call asked. In the group's own vocabulary, protecting an image is self-importance.
+- **Verdict:** **open** on what he remembered; **frame won** on whose conduct got examined.
+
+### Dragons' Den: a fair point, told to "STFU", then conceded
+
+- **Sources:** call 41, caption tier; TAC #31554–31574 (2025-11-13).
+- **Teaching:** apprentices are set the TV show *Dragons' Den* to develop a business mind.
+- **Call 41:** `yar` reported what he had seen: passion, a working product, existing users, knowing
+  the numbers. It was called a "chat GPT answer", and he was asked repeatedly why the task had been
+  given. The teacher supplied the answer himself at `01:13`: learn how to sell, because the games
+  will have to be sold.
+- **TAC, seven months later:** `rook` wondered how well the show translates to real business, since
+  *"it's made for entertainment not education"* (#31557). He admitted he had not looked into it.
+  `vela` asked, fairly, why he was advising others without a conclusion (#31562). The teacher then
+  scripted her reply: *"Tell him this exactly: If you haven't even watched the show then STFU"*
+  (#31563), and had her record it as a voice message (#31564).
+- **What happened next:** `rook` thanked them for being "put in check" and called his point *"my own
+  bs"* (#31572). Seven minutes later the teacher wrote: *"**You had a fair point** about
+  it being entertainment more than educational"*, and advised him to save his energy and just
+  praise her (#31573). `rook` answered by naming his own *"self-righteousness"* (#31574).
+- **Reading:** two things were true. `rook` had not watched the show, so the challenge was
+  legitimate. His doubt was also sound, and the teacher said so. But the concession changed
+  nothing about the task. The lesson drawn was how to stop raising the point.
+- **Counter-examples, logged on purpose:** the concession itself is public and plain. In call 41 the
+  teacher also withdrew a criticism after checking with `fenn`: *"Okay, great. So, I misheard that"*
+  (`00:57`). The advice to learn selling is sound on its own.
+- **Verdict:** **point conceded, teaching unchanged.**
+
 ## Open items
 
 - **"Everyone is working for themselves now"** (call 76, `00:34`). The teacher gave universal
