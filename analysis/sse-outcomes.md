@@ -329,6 +329,53 @@ not, which is a small warning about the arrived-with/acquired-here distinction g
 - **To firm both up:** locate the messages or calls these come from (TAC pull after 2026-09-06,
   or calls 70–77), with dates. Until then, treat both as `yar`'s reports.
 
+## Live case opened, 2026-12-22: `wren` and the army
+
+**Status: still serving, no resignation or exit date found.** Contract signed **2025-05-13** (msg
+28540): **1 year, 7 months, 9 days** as of 2026-12-22. The one-year minimum set by the teacher on
+pain of losing the apprenticeship (msg 28351) has passed. **Score: L0, employment.** No income
+from her own work was found in the messages and recent essays checked; it may exist unposted.
+
+**The drift toward leaving, dated:**
+
+- **2026-09-12** (msg 35478): still plans *"on leaving and having my SSE"*; the army is a way to
+  collect skills and market value for it.
+- **2026-10-20** (msg 35829): wants to stay *"at least until February next year"*.
+- **2026-11-07** (msg 36327): the SSE is to be a survival and self-defence training center.
+- **2026-12-13** (essay, msg 37797): *"my army days are coming to an end"*. Reasons given: physical
+  load, injuries among long-serving women, fewer skills gained than expected, wasted time.
+- **2026-12-15** (msg 37808): enthusiasm is now for a different project, an online channel she
+  credits to the teacher's idea. Audience growth reported, no sales.
+- **2026-12-22** (msg 37935, reply to `vela`): *"I don't want to work for somebody else for 8 hours a
+  day anymore"*. The army was *"REALLY great for me"* but *"deprived me of being feminine, creative
+  and expressive"*. The injuries, she says here, built up over 20-25 years of service.
+
+**Reading (interpretation, not record).** The reply weakens injury as a reason to leave *now* and
+leaves the main one: she no longer wants this life. That is a reason to exit a job, not evidence of
+a business ready to replace it: no offer, price, client or date is stated, and the planned venture
+changed within about five weeks. The army itself looks like a real gain in follow-through and
+confidence, but through structured employment, not SSE.
+
+**What to score.** The clock starts when army pay stops: does her own work cover her costs for
+twelve consecutive months **without drawing on savings**? She reports having savings, so living
+comfortably after leaving proves nothing by itself. Record the exit date, any return to employment,
+and which venture is live. This case is tracked separately; the 2026-08-17 prediction is unchanged.
+
+## Second score, added 2026-12-22: percentage covered
+
+At `yar`'s request, outcomes are also scored as a percentage, because pass/fail hides real progress.
+**The 2026-08-17 prediction stays as written and is still scored on its own terms**; this sits
+beside it and does not replace it.
+
+- **Measure:** the share of prior income covered by the person's own work, net of costs, averaged
+  over twelve months. Where prior income is unknown, use living costs and say so.
+- **Excluded:** savings, inheritance, a partner's income, and employment or customer-supplied work.
+- **Uncertainty:** real figures are rarely posted, so give a range and mark it as self-reported or
+  corroborated. If there is no basis for a range, write "unknown", not 0%.
+
+`yar`'s stance, for the record: he is cheering for all of them, and would be glad to see the
+prediction fail.
+
 ## Data to pull
 
 The financial detail lives in essays, not chat, so this needs the same extraction pipeline as `commitments-vs-outcomes.md` — one download of the 1,719 essays, then two passes: one for the teacher's SSE claims and timescales, one for per-person income and venture events. Chat search alone will not settle it; a first sweep found only about 200 messages group-wide with any monetary figure, and most were gifting-task reports.
